@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tech Notes | Jagdish</title>
+  <title>Experiment & Learn</title>
 
   <style>
     * {
@@ -14,8 +14,8 @@
     }
 
     body {
-      background: #0b0f19;
-      color: #e5e7eb;
+      background: #f9fafb;
+      color: #111827;
       line-height: 1.7;
     }
 
@@ -28,27 +28,31 @@
     header h1 {
       font-size: 3rem;
       margin-bottom: 10px;
+      color: #2563eb;
     }
 
     header p {
-      color: #9ca3af;
+      color: #4b5563;
       font-size: 1.1rem;
     }
 
     nav {
       max-width: 900px;
       margin: 0 auto 60px;
-      padding: 0 20px;
+      padding: 0 20px 15px;
       display: flex;
       gap: 20px;
-      border-bottom: 1px solid #1f2933;
-      padding-bottom: 15px;
+      border-bottom: 1px solid #e5e7eb;
     }
 
     nav a {
-      color: #38bdf8;
+      color: #2563eb;
       text-decoration: none;
       font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
     }
 
     main {
@@ -58,8 +62,8 @@
     }
 
     article {
-      padding: 30px 0;
-      border-bottom: 1px solid #1f2933;
+      padding: 32px 0;
+      border-bottom: 1px solid #e5e7eb;
     }
 
     article h2 {
@@ -68,16 +72,16 @@
     }
 
     article a {
-      color: #e5e7eb;
+      color: #111827;
       text-decoration: none;
     }
 
     article a:hover {
-      text-decoration: underline;
+      color: #2563eb;
     }
 
     .meta {
-      color: #94a3b8;
+      color: #6b7280;
       font-size: 0.9rem;
       margin-bottom: 10px;
     }
@@ -86,7 +90,7 @@
       max-width: 900px;
       margin: 80px auto 30px;
       padding: 0 20px;
-      color: #94a3b8;
+      color: #6b7280;
       font-size: 0.9rem;
       text-align: center;
     }
@@ -96,39 +100,45 @@
 <body>
 
   <header>
-    <h1>Tech Notes</h1>
-    <p>Android • AI • Systems • Experiments</p>
+    <h1>Experiment & Learn</h1>
+    <p>Hands-on notes on Android, AI, and building things from scratch.</p>
   </header>
 
   <nav>
     <a href="#">Home</a>
     <a href="#">Blog</a>
-    <a href="#">Projects</a>
+    <a href="#">Experiments</a>
     <a href="#">About</a>
   </nav>
 
   <main>
     <article>
-      <h2><a href="posts/android-image-picker.html">Android Image Picker: ByteArray without Pain</a></h2>
-      <div class="meta">Jan 15, 2026 · Android</div>
-      <p>How to safely read selected images into a strict ByteArray using modern Android APIs.</p>
+      <h2><a href="posts/android-image-picker.html">
+        Android Image Picker: ByteArray the Right Way
+      </a></h2>
+      <div class="meta">Jan 2026 · Android</div>
+      <p>Reading images into a strict ByteArray using modern Android APIs without nulls.</p>
     </article>
 
     <article>
-      <h2><a href="posts/viewmodel-long-init.html">Handling Long Initialization without viewModelScope</a></h2>
-      <div class="meta">Jan 10, 2026 · Kotlin</div>
-      <p>Patterns to manage long-running engine initialization outside of ViewModelScope.</p>
+      <h2><a href="posts/engine-init.html">
+        Long Initialization without viewModelScope
+      </a></h2>
+      <div class="meta">Jan 2026 · Kotlin</div>
+      <p>Designing long-running engines safely outside of ViewModelScope.</p>
     </article>
 
     <article>
-      <h2><a href="posts/vit-cam.html">Class Activation Maps for ViT Models</a></h2>
-      <div class="meta">Dec 30, 2025 · ML</div>
-      <p>Grounding vision transformers with attention rollout and CAM techniques.</p>
+      <h2><a href="posts/vit-cam.html">
+        Grounding Vision Transformers with CAM
+      </a></h2>
+      <div class="meta">Dec 2025 · ML</div>
+      <p>Making ViT models explainable using attention rollout and CAM techniques.</p>
     </article>
   </main>
 
   <footer>
-    © 2026 Jagdish Samant · Built with HTML · Hosted on GitHub Pages
+    © 2026 Jagdish Samant · Built to experiment & learn
   </footer>
 
 </body>
